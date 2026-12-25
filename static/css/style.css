@@ -1,0 +1,11 @@
+body{
+    
+/* 
+  this gives the page it own background color of navy blue
+  and make the text white
+*/
+
+    background-color: navy;
+    
+    color: white;
+}
