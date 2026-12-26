@@ -1,5 +1,5 @@
+/* this is for the body section for our webpage */
 body{
-    
 /* 
   this gives the page it own background color of navy blue
   and make the text white
@@ -8,4 +8,9 @@ body{
     background-color: navy;
     
     color: white;
+}
+/* this connect our base html to css program */
+nav {
+
+  color: lightblue;
 }
