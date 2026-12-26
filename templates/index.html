@@ -1,14 +1,11 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
-    <title>Engineering Portfolio</title>
-
-</head>
-<body>
-    <h1> Benjamin Godo </h1>
-    <p>I'm a junior computer engineering student at Georgia Southern.</p>
-
-</body>
-</html>
+<!-- This is allow template inheritance so multiple page can share the same features-->
+{% extends "base.html" %}
+<!-- this allow for the title to be share through inheritance -->
+{% block title %}My Engineering Portfolio{% endblock %}
+<!-- Allow for it to share the base html setup-->
+{% block body %}
+<h1> Benji Godo </h1>
+<hr> 
+ <p>I'm a junior computer engineering student at Georgia Southern.</p>
+ <!-- This close was it being shared through inheritance-->
+ {% endblock %}
