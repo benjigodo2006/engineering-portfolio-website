@@ -6,6 +6,11 @@
     <title> {% block title %} {% endblock %} </title>
 </head>
 <body>
+    <nav>
+<!-- This acts as a access path for our app that direct to home part of the webpage using hyperlink-->
+<a href="{{ url_for('home') }} ">Home</a>
+<a href= "/#skills">about</a>
+</nav>
 {% block body %} {% endblock %}
 </body>
 </html>
