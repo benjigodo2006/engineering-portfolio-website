@@ -4,9 +4,17 @@ body{
   this gives the page it own background color of navy blue
   and make the text white
 */
-
     background-color: navy;
-    
+    font-family: Arial, Helvetica, sans-serif;
+/* this limit how wide the page content can be */
+    max-width: 800px ;
+    /* this set the margin and auto center the page*/
+    margin: 0 auto;
+
+    /* add padding which helps centered text on the edge of the screen*/
+    padding: 0 20px;
+      /* adds spacing between the lines of text*/
+    line-height: 1.6;
     color: white;
 }
 /* this changes the color for link in the html file */
