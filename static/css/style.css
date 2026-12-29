@@ -9,8 +9,8 @@ body{
     
     color: white;
 }
-/* this connect our base html to css program */
-nav {
+/* this changes the color for link in the html file */
+ a {
 
   color: lightblue;
 }
